@@ -30,8 +30,8 @@ app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
   res.status(500).json({ error: 'Internal server error.' });
 });
 
-app.listen(SERVER_PORT, '127.0.0.1', () => {
+app.listen(SERVER_PORT, '0.0.0.0', () => {
   console.log(
-    `[BREACHLAB AI Backend] Listening on http://127.0.0.1:${SERVER_PORT} (geminiConfigured=${isGeminiConfigured()})`
+    `[BREACHLAB AI Backend] Listening on port ${SERVER_PORT} (geminiConfigured=${isGeminiConfigured()})`
   );
 });
