@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://breachlab-ai-api.onrender.com/api/$1"
+    }
+  ]
+}
